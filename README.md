@@ -31,7 +31,7 @@ This can be done in 2 ways, because of solana's \~1.2kB transaction size limitat
 ## Possible attack vectors
 ### Fake block headers
 A party might start submitting valid bitcoin blockheaders to the bitcoin relay and not on the bitcoin main chain. However as those blockheaders must be valid a non-trivial amount of resources must be expedited on PoW. Cost of such an attack depends on whether there is at least 1 honest party submitting blockheaders to the relay:
-- if there are no honest parties, the cost of faking 1 blockheader can be expressed as value of lost bitcoin block reward incurred due to not submitting the blockheader to the main chain, which is currently 6.25 BTC ~ 140k usd
+- if there are no honest parties, the cost of faking 1 blockheader can be expressed as value of lost bitcoin block reward incurred due to not submitting the blockheader to the main chain, which is currently 3.125 BTC (the block subsidy has been 3.125 BTC since the fourth halving at block 840,000 on 2024-04-20; the next halving is expected around block 1,050,000, estimated ~2028)
 - if there is at least 1 honest party, the adversary party needs to capture at least 51% of the bitcoin hashing power to overrun the honest chain submitted by honest party
 
 ## Building
